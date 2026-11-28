@@ -1,0 +1,23 @@
+After cloning to regenerate everything
+======================================
+
+- makerenderlinks.sh: recreates all the soft links to our convenience scripts
+
+- fullgenerate.sh: regenerates all the images and pdf files
+  This will take quite long time. An estimated 5 1/2 hours (on my laptop).
+
+- publishzips.sh: generate and emit .zip files to ./courses subidrectgories
+
+- learnmath.bernatchez.net/refreshzips.sh: repopulate bucket/zipfiles/ with .zip files from ./courses 
+
+- fullinclude.sh: generate .incl files (en,fr, and es) files for includingreferences to zip files
+
+- regenerate the website as follows:
+  cd learnmath.bernatchez.net
+  make pubhtml
+  # it will rebuild the site with the fresh zips
+  # then it will publish it to our current bunny.net CDN location
+  # In order to push that out to the CDN endpoints you need to
+  # invoke the command suggested by the make
+
+

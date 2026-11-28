@@ -9,7 +9,8 @@ GREEN='\033[32m'
 YELLOW='\033[33m'
 BLUE='\033[34m'
 RESET='\033[0m'
-
+echo -e "${0}: ${RED}deprecated ${YELLOW}Use publishzips.sh instead.${RESET}"
+exit 0
 confirm() {
     local reply
     read -r -p "$1 [y/N] " reply </dev/tty

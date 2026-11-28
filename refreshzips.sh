@@ -1,6 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 #
+cd "$(dirname "$0")" || exit 1
+
 # Must match the one in samplewrapunit.sh
 SHIPTARGET="${HOME}/repos/claudegrab/courses"
 #
@@ -27,7 +29,6 @@ if confirm "Clear former zips out of "${SITEZIPS}" ?" ; then
 	echo -e "${RESET}Removing"
 	pushd "${SITEZIPS}/" >/dev/null
 	pwd
-	echo /usr/bin/rm -f *.zip
 	/usr/bin/rm -f *.zip
 	popd >/dev/null
     else

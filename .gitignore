@@ -7,8 +7,10 @@ s3cfg
 #
 # A script I use all over the place hard coded to what I am currently
 # reviewing must be ignored
-vp
+vp.sh
 renderall.sh
+wrapunit.sh
+renderunit.sh
 *.incl
 *.errlog
 *.stylelog
@@ -47,3 +49,4 @@ build/*
 **/bucket/*
 **/content/*
 **/courses/*
+
