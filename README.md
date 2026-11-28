@@ -5,12 +5,39 @@ lesson has a lesson and a paired worksheet, each with a solutions
 version, each in English and French — 4 `.rst` files per lesson. Every
 figure is a standalone `gnuplot` script rather than an extracted/traced
 image, so figures can be regenerated and tweaked without re-touching the
-source PDF. Output is meant to render both to PDF (today) and to a
-Pelican HTML site (eventually) from the same `.rst` sources.
+source PDF. Output renders both to PDF and to a Pelican HTML site, from
+the same `.rst` sources.
 
 This file is the practical "how do I do the next thing" guide. For the
 reasoning behind these choices, and a record of what's been tried and
 reverted, see `CLAUDE.md`.
+
+## Project status and deployment
+
+As of 2026-11-28, all three courses' content is complete in English and
+French, and the project is **beta ready and deployed**. Beyond the
+content-authoring workflow this file describes, the repo also builds and
+deploys a public site, `learnmath.bernatchez.net` (Pelican-based), to the
+bunny.net CDN, offering per-unit `.zip` downloads of the generated PDFs.
+
+Two files are the canonical reference for this side of the project —
+read them first, especially if you're a different maintainer picking
+this up:
+
+- **`state-of-project.txt`** — what the repo is and its current state,
+  in brief.
+- **`clonenote.txt`** — the exact command sequence to regenerate
+  everything from a fresh clone:
+  1. `makerenderlinks.sh` — recreate convenience symlinks.
+  2. `fullgenerate.sh` — regenerate every image and PDF (~5.5 hours).
+  3. `publishzips.sh` — package PDFs into `./courses/*.zip`.
+  4. `learnmath.bernatchez.net/refreshzips.sh` — copy those zips into
+     the site's `bucket/zipfiles/`.
+  5. `fullinclude.sh` — generate `.incl` reference files (en/fr/es).
+  6. `cd learnmath.bernatchez.net && make pubhtml` — rebuild and
+     publish the site to bunny.net; this prints a CDN cache-purge
+     command at the end that must be run manually to refresh the live
+     edge caches.
 
 ## Course layer
 
