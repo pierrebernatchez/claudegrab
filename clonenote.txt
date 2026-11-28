@@ -1,12 +1,14 @@
-After cloning to regenerate everything
-======================================
+After cloning from github
+=========================
+Take these steps to emit all the necessary generated files for
+everything to work properly.
 
 - makerenderlinks.sh: recreates all the soft links to our convenience scripts
 
 - fullgenerate.sh: regenerates all the images and pdf files
   This will take quite long time. An estimated 5 1/2 hours (on my laptop).
 
-- publishzips.sh: generate and emit .zip files to ./courses subidrectgories
+- publishzips.sh: generate and emit .zip files to ./courses subdirectories
 
 - learnmath.bernatchez.net/refreshzips.sh: repopulate bucket/zipfiles/ with .zip files from ./courses 
 
