@@ -1,0 +1,38 @@
+This git repository encapsulates the wherewithal to generate .pdf documents
+from .rst, .gp, and .tableau sources.
+
+The documents are useful for teaching math in 3 specific courses:
+   g11-math
+   g12-advanced-functions
+   g12-calculus-and-vectors
+all the documents are available in both english and french.
+
+We used claude to generate the .rst, .gp, .tableau  starting from upstream
+.pdf files.  These .rst, .gp, .tableau files are the basis we need 
+for generating the documents.
+
+We also used Claude to translate all the documents to french.
+
+Included in this project is the information claude kept to know how to
+do it again.
+
+Our repository also contains the wherewithall to generate a small
+website 'learnmath.bernatchez.net' using pelican, and to deploy that
+site to the bunny.net content delivery network. The website allows us
+to deploy per unit zip files of our documents, thus making them
+available for download.
+
+In brief we have our claude generated .rst, .gp, and .tableau content
+from which our .pdf files are generated.
+We have some scripts we can use to generate .pdf from source.
+We have scripts to wrap those .pdf files into per unit .zip files.
+We have the wherewithall to generate a site, and deploy it -containing our zip files-.
+
+The steps to perform all this generation from a recently git cloned copy
+of the claudegrab project are outlined in the file clonenote.txt.
+
+The current state of the project is that all the material for the three
+courses is complete.  Everything is beta ready.  We have
+generated and deployed the site containing our .zip files.
+
+

@@ -19,7 +19,8 @@ everything to work properly.
   make pubhtml
   # it will rebuild the site with the fresh zips
   # then it will publish it to our current bunny.net CDN location
-  # In order to push that out to the CDN endpoints you need to
-  # invoke the command suggested by the make
+  # the last thing the make does is to print a command you can use
+  # to push out the site elements to CDN endpoints.
+  # You need to invoke such a command to make sure the CDN endpoint caches are refreshed.
 
 
